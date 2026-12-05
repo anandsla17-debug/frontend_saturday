@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array advance</title>
+    <script>
+        // map(modify) find filter includes reducer =>map
+let salary=[10000,20000,50000,40000];
+//map => change =>1000 
+
+let result=salary.map(anand=>anand+1000);
+console.log(result)
+
+let names =["arun","jeeva","kumar"];
+let output=names.map(add=>"welcome to "+add);
+
+console.log(output);
+//return array
+let amount=[100,200,300,400,100,300,400];
+ amount=amount.filter(f=>f==100);//reassign
+console.log(amount);
+// find =>first
+
+let findamount=amount.find(g=>g==100);
+console.log(findamount);
+
+// array to object =>compancy=>manager,developer,testing
+let company=[
+    {
+        name:"arun",role:"developer",amount:10000
+    },
+    {
+        name:"kumar",role:"manager",amount:20000
+    },
+    {
+        name:"jeeva",role:"tester",amount:5000
+    },
+    {
+        name:"mic",role:"tester",amount:10000
+    }
+];
+
+let role=company.filter(info=>info.role=="tester");
+console.log(role);
+company.map(roles=>roles.role="manager");
+company.map(amount=>amount.amount=100);
+console.log(company);
+let team=company.find(info=>info.role="tester");
+console.log(team);// object ,value =>first team
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
