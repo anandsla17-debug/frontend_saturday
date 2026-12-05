@@ -46,9 +46,23 @@ console.log(role);
 company.map(roles=>roles.role="manager");
 company.map(amount=>amount.amount=100);
 console.log(company);
-let team=company.find(info=>info.role="tester");
+let team=company.find(info=>info.role=="manager");
 console.log(team);// object ,value =>first team
+for(let i=0;i<company.length;i++){
+console.log(company[i].name.includes("arun")+"row"+i);
+console.log(company[i].role.includes("manager")+"row"+ company[i].role)
+}
+let person=["gokul","harish","leena",700];
+console.log(person.includes(700));
 
+// reduce =>sum
+let no=[1,2,3,4,5];
+let total=no.reduce(
+    function(increment,currentno){
+return increment+currentno;
+    }
+    ,0);
+console.log(total);
     </script>
 </head>
 <body>
