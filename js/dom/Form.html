@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script>
+        function  input1(){
+            
+            let input1=document.getElementsByTagName("input")[0].value;
+        
+
+            let span1=document.getElementsByTagName("span")[0];
+            if(input1.length<5){  
+                 console.log(input1.length);
+              span1.textContent="must provide 5 letter";
+              span1.style.color="red";
+            }else{ 
+                span1.textContent="✅done";
+                span1.style.color="green";
+                setTimeout(function(){
+span1.textContent="";
+                },2000)
+                
+            }
+          
+
+        }
+
+        function input2(){
+            let input2=document.getElementsByTagName("input")[1].value;
+            let span2=document.getElementsByTagName("span")[1];
+        if(input2<18){
+span2.textContent="age must be in 18 above";
+span2.style.color="red";
+        }else{
+            span2.textContent="✅now your age is 18 above"
+            span2.style.color="green";
+           setTimeout(function()
+           {
+       span2.textContent="";
+           },2000)
+             
+        }
+
+        }
+
+        // password=> if=> 8 digt password  else =>now password is 8 digt
+     </script>
+</head>
+<body>
+    <form class="container p-3 border border-primary mt-2 rounded" style="width: 300px;">
+        <h1 class="text-center">Registration form</h1>
+        <input oninput="input1()" class="form-control mt-2" type="text" placeholder="Enter your name">
+        <span></span>
+        <input oninput="input2()" class="form-control mt-2" type="number" placeholder="Enter your age">
+        <span></span>
+        <input  class="form-control mt-2" type="text" placeholder="Enter your password">
+        <button class="btn btn-primary mt-2 w-100">Submit</button>
+    </form>
+ 
+</body>
+</html>

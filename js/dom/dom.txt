@@ -1,0 +1,7 @@
+dom full form=>document object model  => js change  => method will be in js
+
+getElementsByclassname()=>target element using class
+getElementSByTagname()=>target element using tag name
+getElementByid()=>target element using id unquie
+
+textcontent,style=>...

@@ -22,7 +22,4 @@ function change_bgcolor(){
     button.textContent="Dark";
     ptag.style.color="black";
    }
-
-   
-
 }
