@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+    <script>
+
+        function mouse(){
+            let ptag= document.querySelectorAll("p")[0];
+            ptag.textContent="button is mouse over"
+            setTimeout(function(){
+                ptag.textContent="";
+            },2000)
+        }
+        function color(){
+let ptag= document.getElementsByTagName("p")[1];
+let select =document.getElementsByTagName("select")[0];
+console.log(select.value);
+if(select.value=="out"){
+    ptag.style.color="green";
+}else if(select.value=="in"){
+    ptag.style.color="red";
+}
+        }
+    </script>
+</head>
+<body>
+    <p></p>
+    <button onmouseout="mouse()">event</button>
+    <select onchange="color()" >
+        <option value="in">in</option>
+        <option value="out">out</option>
+    </select>
+    <p>Hello world</p>
+</body>
+</html>
