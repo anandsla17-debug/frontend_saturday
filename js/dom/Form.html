@@ -47,18 +47,57 @@ span2.style.color="red";
         }
 
         // password=> if=> 8 digt password  else =>now password is 8 digt
+
+        function input3(){
+            let input3= document.getElementsByTagName("input")[2].value;
+            console.log(input3.length);
+           let message= document.getElementsByTagName("span")[2];
+            if(input3.length<8){
+           message.textContent="must provided 8 digit";
+           message.style.color="red";
+
+            }else{
+                message.textContent="✅Correct password"
+                message.style.color="green";
+                setTimeout(function(){
+                    message.textContent="";
+                },2000);
+            }
+        }
+
+        function inputcollect(event){
+            event.preventDefault();// stop page refesh
+            let formaall= document.querySelector("form");
+            //childern all=>h1 ,p ,span etc..
+            //elements=>control element  =>input ,button
+            // console.log(formaall.children);
+            // console.log(formaall.elements);  =>doubt
+            let input1=formaall.elements[0].value;
+            let input2=formaall.elements[1].value;
+            let input3=formaall.elements[2].value;
+            console.log(input1,input2,input3);
+               let output=document.querySelector("#result");
+           output.innerHTML+=`<p>name:${input1}</p>
+           <p>age:${input2}</p>
+           <p>password:${input3}</p>`;
+
+        }
      </script>
 </head>
 <body>
-    <form class="container p-3 border border-primary mt-2 rounded" style="width: 300px;">
+    <form onsubmit="inputcollect(event)" class="container p-3 border border-primary mt-2 rounded" style="width: 300px;">
         <h1 class="text-center">Registration form</h1>
-        <input oninput="input1()" class="form-control mt-2" type="text" placeholder="Enter your name">
+        <input oninput="input1()" class="form-control mt-2" type="text" placeholder="Enter your name" required>
         <span></span>
-        <input oninput="input2()" class="form-control mt-2" type="number" placeholder="Enter your age">
+        <input oninput="input2()" class="form-control mt-2" type="number" placeholder="Enter your age" required>
         <span></span>
-        <input  class="form-control mt-2" type="text" placeholder="Enter your password">
-        <button class="btn btn-primary mt-2 w-100">Submit</button>
+        <input oninput="input3()"  class="form-control mt-2" type="text" placeholder="Enter your password" required>
+        <span></span>
+        <button  class="btn btn-primary mt-2 w-100">Submit</button>
     </form>
+    <div id="result">
+   
+    </div>
  
 </body>
 </html>

@@ -5,3 +5,7 @@ getElementSByTagname()=>target element using tag name
 getElementByid()=>target element using id unquie
 
 textcontent,style=>...
+
+//all =><#=id,tag,.=class
+queryselector(".fun");//it target first element do not privode index
+queryAllselector("#id"); // index all element
