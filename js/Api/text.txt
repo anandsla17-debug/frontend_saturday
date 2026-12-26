@@ -1,0 +1,12 @@
+Api=>Application program interface (api)
+api=>backend=>middle +database
+
+request and response
+get=>display ✅
+ put=>already stored information edit 
+post=>new store 
+delete=>delete (remove)
+
+json=>java script object notation 
+
+rest api =>   text,json,multi=>file,video,audio
